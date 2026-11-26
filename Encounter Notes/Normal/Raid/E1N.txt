@@ -1,0 +1,56 @@
+spear of paradise - tankbuster
+
+eden's gravity - raidwide (% damage)
+
+vice and virtue (dps) - each dps gets a puddle under them, place them away from the boss
+eden's flare - a doughnut aoe, inside the hitbox is safe
+
+vice and virtue (tanks) - each tank is tethered and will get a line aoe tankbuster
+
+tankbuster
+
+pure light - the boss teleports to a corner and will eventually cast a big roomwide cleave in front of it
+
+delta attack - creates an icy point blank aoe and a thunder plus aoe centred on the boss, each player also gets a fire spread aoe
+	spread out to avoid overlapping the aoes
+
+dimensional shift - big raidwide (% damage) and phase transition, also creates 8 orbs in a circle around the boss
+
+pure beam - creates six sets of three line aoes from some of the orbs
+paradise lost - creates three sets of puddles under five random players
+pure light - dodge all aoes while moving towards the boss
+	be careful about moving immediately to the safe zone otherwise you might cover it in aoes
+
+dimensional shift
+
+fragor maximus - big raidwide and phase transition, go south for proximity markers
+
+paradisal dive - two guardians of paradise spawn that each tank should pick up, drag south and face away from the party
+	focus one down then the other
+mana burst - raidwide
+raidwide
+enrage
+
+eternal breath - big cutscene raidwide, fall asleep
+
+vice and virtue (tanks)
+tankbuster
+
+pure light
+
+delta attack
+
+dimensional shift
+
+pure beam
+paradise lost
+pure light
+
+dimensional shift
+
+vice and virtue (dps)
+eden's flare
+
+raidwide
+
+loops from vice and virtue (tanks) after eternal breath until defeated

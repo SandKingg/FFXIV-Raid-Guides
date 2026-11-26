@@ -22,15 +22,15 @@ pure light
 dimensional shift
 
 fragor maximus - big raidwide and phase transition, go south for proximity markers
-	two guardians of paradise spawn that each tank should pick up, drag south and face away from the party
-	focus one down then the other
 
+paradisal dive - two guardians of paradise spawn that each tank should pick up, drag south and face away from the party
+	focus one down then the other
 mana boost - interruptible cast that tanks should interrupt
 mana burst - big raidwide
 mana burst
 unto dust - add enrage
 
-eternal breath - fall asleep
+eternal breath - big cutscene raidwide, fall asleep
 
 paradise regained - alters/enhances everything (indicated by reg)
 
@@ -43,6 +43,7 @@ delta attack (reg) - big doughnut aoe means party stays in, tanks spread NE and 
 vice and virtue (healers) (reg) - healers should pass their debuffs to dps this time, since it gives vuln, dot and healing down
 
 tankbuster
+
 dimensional shift 3 - spawns 4 light orbs and 4 arcane spheres
 
 arcane spheres - meteors that should be destroyed before they hit
@@ -50,6 +51,7 @@ pure beam 2 - each light orb fires a three-pronged attack towards the closest pl
 	assign baiters to each orb and they should bait the first hit towards the outside such that it turns AWAY from the centre
 
 pure light
+
 dimensional shift
 raidwide
 eden's flare
@@ -58,9 +60,11 @@ tankbusters
 vice and virtue (dps) - bait away from delta attack safe spots (bait to cardinals)
 delta attack
 vice and virtue (healers)
+
 dimensional shift 4 - same as 3
 arcane spheres + pure beam
 pure light
+
 dimensional shift 5
 raidwide
 eden's flare

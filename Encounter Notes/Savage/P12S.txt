@@ -91,8 +91,9 @@ superchain theory iia - spawns another array of shapes with three activation sph
 	the second is always in
 	the third is either clocks or pairs
 trinity of souls - look which side is getting cleaved first and solve the first shapes on the safe side
-	quickly move in when running to the final activation sphere, staying on the safe side from the cleaves
-	then keep running and solve the final shape
+	quickly move into mid, staying on the safe side from the cleaves
+	then quickly run to the final activation sphere, which can be the same as the first one
+	the third cleave resolves before the pairs/clocks so dodge that first then quickly get into position
 
 peri/apodialogos
 raidwide

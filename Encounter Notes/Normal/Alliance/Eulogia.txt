@@ -1,0 +1,80 @@
+dawn of time - raidwide
+
+first form - creates a path of arrows on the ground and indicates a half-room cleave on the side where the glowing arms are
+second form - extends the path and indicates another half-room cleave
+third form - extends the path once more and indicates another half-room cleave
+quintessence - quickly travels on the paths of arrows, doing the aoes she indicated previously at the end of each segment
+
+first form + second form + third form - this time the third form will indicate a doughnut aoe
+	a circle of glowing arms all around her means doughnut
+quintessence
+
+sunbeam - aoe tankbusters on each tank
+
+the whorl - a big raidwide that changes the arena
+
+love's light - creates four moons at the edge of the arena, one starting half-full and the others getting progressively less full
+full bright - the moons gradually fill, each doing a large line aoe once it's full
+	you can use the lines on the floor to see where the aoe will hit
+
+solar fans - throws out her fans in front and behind her, doing line aoes
+	the fans then rotate around the arena, ninety degrees each time
+radiant finish - causes the fans to explode in massive point-blank aoes
+	stay very close to her front/back or to her left/right to dodge
+
+hydrostasis - creates three knockback circles numbered from 1 to 3, indicating which order they will explode in
+	these knockbacks are very big, so make sure to always get knocked towards the next one in sequence
+time and tide - accelerates knockback circle 3, turning it into 1 and increasing the numbers of the other two
+	essentially the sequence starts from 3 instead of 1
+
+destructive bolt - a stack marker on a random player
+
+hieroglyphika - turns the arena into a 4x4 grid of squares with two squares being safe
+	the safe spots will always be a corner tile and a non-corner edge tile
+	the grid then rotates 90 degrees in the indicated direction, so stand where the safe spot will end up
+hand of the destroyer - channels towards one of two portals, creating an enormous fist out of it that punches anybody hit off the platform
+	this is obviously an instant kill so make absolutely sure to dodge quickly after the bind from hieroglyphika wears off
+
+matron's breath - creates two patches of flowers, one blue and one yellow, then does four aoes that are either blue or yellow
+	stand in the matching colour of flower to avoid damage, and even get a tiny bit of healing
+
+torrential tridents - launches her tridents in the air, causing six more to rain down in sequence
+	these then explode into large point-blank aoes in the order they came down
+
+destructive bolt
+
+byregot's strike - jumps to a blue knockback circle doing lightning cone aoes from where she jumps to, indicated by the patterns coming from the boss
+thousandfold thrust - creates many red reticles that converge towards a point, then does a rapid multi-hit half-room cleave in that direction
+
+as above, so below - a raidwide that transitions the skybox to gold or blue and creates six double exaflares in a line
+	the exaflares of the same colour as the skybox are the ones that actually explode
+climbing shot - a big knockback from the centre, avoid getting knocked into an exaflare, or just use knockback resistance
+soaring minuet - a 270-degree cleave in the direction she's facing, indicated by the barrage of arrows
+
+eudaimon eorzea - a massive 12-hit raidwide, with a final big 13th hit at the end
+
+first form + second form + third form
+quintessence
+
+tankbusters
+
+the whorl
+
+random mechanics - chooses one of the eight mechanic 'blocks' at random, without repeating any previous ones
+random mechanics
+random mechanics
+
+destructive bolt
+
+random mechanics
+random mechanics
+random mechanics
+
+destructive bolt
+
+random mechanics
+random mechanics
+
+raidwide
+
+loops from third quintessence until defeated

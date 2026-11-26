@@ -24,11 +24,11 @@ tetraktuos kosmos - this time two triangles create the aoes
 rheognosis petrine - does a rheognosis but includes two water orbs that get knocked back through the arena as well
 	don't stand on the water orb side
 
-hieroglyphica - turns the arena into a 4x4 grid of squares with two squares being safe
+hieroglyphika - turns the arena into a 4x4 grid of squares with two squares being safe
 	the safe spots will always be a corner tile and a non-corner edge tile
-	the grid then rotates 90 degrees in the indicated direction so stand where the safe spot will end up
+	the grid then rotates 90 degrees in the indicated direction, so stand where the safe spot will end up
 
-hieroglyphica
+hieroglyphika
 left/right bank - one safe spot will end up being cleaved, so make sure to dodge where the correct safe spot will be
 	you get a bit of time to dodge after the spin as well
 
@@ -41,7 +41,7 @@ tankbusters
 rheognosis petrine
 thlipsis
 
-hieroglyphica
+hieroglyphika
 left/right bank
 
 hydroptosis

@@ -9,7 +9,6 @@ mega holy x2 - raidwide
 
 gravitational anomaly - places small black puddles on the arena that will expand into bigger aoes
 	make sure to stay well away from them
-
 sacrament/radiant sacrament - one of two abilities
 	sacrament - fires four big line aoes towards the cardinals in the direction the boss is facing
 	radiant sacrament - a doughnut aoe, run into the boss's hitbox
@@ -50,8 +49,8 @@ temporal stasis - gives players debuffs then stops time at the end of the cast a
 		shared sentence dps goes north and stacks with one or both tanks on A
 	healers
 		healers will stack north, a bit away from the tank/dps stack, on B
-
 gravitational anomaly + sacrament/radiant sacrament - depending on positioning you may need to rotate to dodge the aoes and sprint can be useful here
+
 raidwide
 tankbuster combo
 
@@ -69,8 +68,8 @@ temporal stasis 2 - different debuffs this time
 	dps
 		tether dps go north on A, unless one needs to flex south for the tether
 		shared sentence dps go north, away from each other and stack with the two tethers, one on A and one on B
-
 gravitational anomaly + sacrament/radiant sacrament - always opposite of the previous sacrament
+
 raidwide
 tankbuster combo
 
@@ -85,7 +84,6 @@ judgment crystal - marks a random player that didn't go into the timegate and dr
 	starting north, place them two 'teeth' clockwise of the cardinals
 	MT should be moving the boss to help with positioning here
 	if the boss moves next to a crystal, it explodes with proximity-based damage
-
 incinerating heat
 judgment crystal
 sacrament/radiant sacrament
@@ -142,4 +140,3 @@ raidwide
 holy scourge + chastening heat
 
 loops from void of repentance 2 + communion until enrage
-enrage
