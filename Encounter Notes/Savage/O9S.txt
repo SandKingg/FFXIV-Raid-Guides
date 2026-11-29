@@ -10,7 +10,7 @@ tsunami - sides become unsafe and gives everyone a doughnut aoe debuff
 	supports go off first, then dps
 
 umbra smash - the boss jumps to the further away point out of north or south, dealing proximity damage
-	stay stacked for the doughnuts, then quickly run behind the boss
+	stay stacked opposite of where the boss jumps for the doughnuts, then quickly run behind the boss
 damning edict - a massive cleave through everything in front of the boss
 	stay stacked after for the second doughnuts
 

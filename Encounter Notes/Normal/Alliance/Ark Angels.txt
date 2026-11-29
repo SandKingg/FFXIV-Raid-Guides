@@ -64,7 +64,8 @@ abilities will be prefixed with the caster's abbreviation
 
 (MR) cloudsplitter
 
-(HM) raiton - a massive raidwide (?)
+(HM) raiton - a massive raidwide
+
 (EV) dominion slash
 (HM) cross reaver
 

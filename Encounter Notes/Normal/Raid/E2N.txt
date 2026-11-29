@@ -1,0 +1,61 @@
+doomvoid guillotine - a line aoe through the boss that spawns adds that move outwards from the line in alternating directions
+
+doomvoid slicer - a doughnut aoe that spawns adds that move into towards the centre
+
+shadowflame - tankbusters on both tanks
+
+dark fire iii - spread aoes on four random players
+
+unholy darkness - a stack on a random player
+
+spell-in-waiting - spell in waiting delays the next ability cast
+spell-in-waiting combo 1 - dark fire iii
+	you can get uptime for a few seconds before needing to spread
+
+spell-in-waiting combo 2 - unholy darkness
+
+spell-in-waiting combo 3 - dark fire iii, unholy darkness
+	both go off at the same time so make sure the spreads aren't stacked
+
+entropy - raidwide
+
+empty hate - spawns the hand of erebos at either east or west, doing a big knockback from that side
+	either go to that side or use knockback resist
+
+doomvoid guillotine
+empty hate - dodge adds and get to the correct side
+doomvoid slicer
+
+tankbusters
+raidwide
+
+punishing ray - creates five bleed puddles that need to be soaked
+spell-in-waiting combo 4 - unholy darkness, dark fire iii
+	this time the stack goes off before the spreads, so everybody should stack first
+
+empty hate
+punishing ray
+
+raidwide
+
+shadoweye - a gaze marker on a random player, look away from them
+
+spell-in-waiting combo 5 + doomvoid guillotine + doomvoid slicer - shadoweye
+	the gaze goes off when everyone is moving in for doomvoid slicer, so be quick and look away
+
+raidwide
+
+empty hate
+punishing ray
+spell-in-waiting combo 6 - same as 4
+
+tankbusters
+
+doomvoid guillotine
+empty hate
+doomvoid slicer
+
+shadoweye
+tankbusters
+
+loops from empty hate + punishing ray + spell-in-waiting combo 6 until defeated

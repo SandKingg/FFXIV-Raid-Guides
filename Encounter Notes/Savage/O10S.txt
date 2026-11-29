@@ -58,25 +58,34 @@ horrid roar - party stacks on the third set of orbs to appear, directly in the c
 hot tail - after the third set of bombs explodes, the boss casts a big line aoe towards the tethered player, they need the bulwark to survive
 
 cauterize + exaflares + horrid roar - dodge the dash and stay behind the moving exaflares ASAP
-
 cauterize + horrid roar - exaflares are still moving at this point, be careful
+
 boss is FLYING again now, make sure to swap as there is one auto before the buster
 tankbuster
+
 akh morn
 horrid roar + thunderstorm
 tankbuster
+
 dragon dance + earth shaker/thunderstorm - spin will always be paired with earth shaker, flip will always be paired with thunderstorm
+
 time immemorial
+
 exaflare + ice storm - place puddles on the side the exaflares are travelling to, in the corners if possible
 akh morn - try to find a spot behind an exaflare
+
 northern cross
 dragon dance + earth shaker/thunderstorm - stay in, then move out if needed or slide into the safe spots
+
 horrid roar
 akh rhai
 tankbuster
+
 tankbuster
 dragon dance + earth shaker/thunderstorm
+
 time immemorial
+
 exaflare + ice storm
 akh morn
 enrage
