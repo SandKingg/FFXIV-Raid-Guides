@@ -101,15 +101,15 @@ raidwide
 superchain theory iib - spawns another array of shapes with six activation spheres towards the cardinals, one pair of cardinals having doubles
 	the first two go off at the same time, one in and one out
 	the second two go off at the same time, one out and either clocks or pairs for the other
-	the final two spawn very close to the first two, one out and one in/out + pairs/clocks
+	the final two spawn very close to the first two, one out and one out + clocks
 paradeigma 4 - spawns two anthropoi from red dodecahedra
 	start on the doughnut activation sphere
 parthenos - does a big line aoe in front and behind her
 	run to the side which doesn't have the sphere and do clocks/pairs
 	immediately dodge the line aoes from the redborn anthropoi
-	then run to the final activation sphere and do clocks/pairs in or out
-
+	then run to the final activation sphere and do out + clocks
 unnatural enchainment 2 - destroys 7 of the 8 platforms, leaving just one next to the final activation sphere of the previous mechanic
+
 raidwide - respawns the platforms too
 raidwide
 enrage

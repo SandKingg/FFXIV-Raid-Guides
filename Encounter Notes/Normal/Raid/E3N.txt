@@ -1,0 +1,61 @@
+tidal roar - raidwide
+
+rip current - a line aoe tankbuster
+
+temporary current - fires a diagonal blast of water across the arena, leaving two safe spots in opposite corners
+
+drenching pulse - baited puddles under each player followed by freak wave spread aoes on each player
+temporary current - opposite of the previous
+
+raidwide
+tankbuster
+
+tidal wave - a splash on one side of the arena, followed by a knockback from that side later
+
+undersea quake - breaks the two side columns of the arena
+
+crashing pulse - baited puddles under each player followed by a killer wave stack marker on a random player
+
+raidwide
+temporary current
+
+tsunami - gives each player a debuff
+	one player gets a swirling waters doughnut
+	one healer gets a smothering waters stack marker
+	one tank and one dps get surging waters knockbacks
+	everyone else gets a splashing waters spread aoe
+	one knockback goes off first, then the stack, then the doughnut + spreads, then finally the other knockback
+
+raidwide
+
+maelstrom - leviathan disappears and charges twice across two halves of the arena
+	at the same time expanding aoes spawn that deal damage and afflict players with heavy, so avoid them
+	one charge will be from east or west and the other will be from north or south
+
+raidwide
+tankbuster
+
+tidal wave
+undersea quake 2 - this time he breaks the middle two columns
+
+drenching pulse
+
+temporary current
+temporary current - opposite of the previous
+
+raidwide x2
+tankbuster
+
+drenching pulse
+
+undersea quake 3 - same as 1
+
+tsunami - same as before but you have less space to resolve the debuffs in
+
+temporary current
+temporary current - opposite of the previous
+
+tankbuster
+raidwide x2
+
+loops from maelstrom until defeated
