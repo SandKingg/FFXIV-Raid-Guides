@@ -42,12 +42,12 @@ brawler
 		wave 4 - 3 power plasma alphas, 1 power plasma gamma
 
 swindler
-	height + enumeration - gives everybody height along with one support and one dps enumeration
+	height + enumeration - gives everybody height along with one tank and one healer enumeration
 		height - the platforms are either raised or lowered and each player has high or low vuln
 			make sure you stand on the platform type that does not give you vuln
 			an easy trick to remember is red debuff = red platform (red is stand on higher platforms which glow red slightly)
 		enumeration - will either require 2, 3 or 4 players to stand in the big circle, indicated by the number of orbs
-			assign a priority order for supports and dps for who should stand in or not
+			assign a priority order for melees and ranged for who should stand in or not
 	bio-arithmeticks - raidwide
 	adds 1 - spawns loads of adds that should just be aoed down quickly (or caster LBed) while the MT invulns
 	height
@@ -63,7 +63,7 @@ vortexer
 		when they expire, water is a group stack while thunder is a two-person stack
 		OT will take first thunder while the rest of the group takes water on C
 		the debuffs will pass on to another player on expiry and give vulns to the players they were on
-		previous water always takes next thunder while previous thunder just becomes one of the gorup for next water
+		previous water always takes next thunder while previous thunder just becomes one of the group for next water
 		water also spawns a tornado on expiry that will tether to people cloe to it and deal massive damage
 	fire beam + fire puddles - marks four players for line aoes and spawns a fire puddle under every player
 		wait for puddles, then spread before going to spots for lightning+water
