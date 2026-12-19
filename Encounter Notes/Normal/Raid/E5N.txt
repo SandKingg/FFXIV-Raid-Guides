@@ -1,0 +1,50 @@
+crippling blow - tankbuster
+
+stratospear summons - summons two spears towards east and west, one smaller and one larger
+judgment jolt - causes the large spear to explode in a massive point-blank aoe, so stay far away from it
+	also spawns orbs on the arena, run into one to get a stack that protects you from certain abilities
+
+stormcloud summons - marks two players with purple markers that will place stormclouds after a few seconds
+	these stormclouds linger for a while, doing occasional point-blank aoes underneath them
+	if they are too close, they merge and begin pulsing raidwides that also give damage down, so make sure they are far apart
+
+judgment volts - raidwide that also spawns orbs
+
+tankbuster
+
+fury's bolt - empowers ramuh's next ability, causing it to do more damage to anyone without at least one orb stack and give a vuln
+	also removes one orb stack from anyone still alive
+divine judgment volts - empowered raidwide
+
+tribunal summons (big) - creates a large add at north that charges through the arena, doing a big lateral knockback
+
+tribunal summons (small) - creates three small adds at east or west that charge through the arena, doing line aoes that also knockback anybody hit
+	stay in a safe line to dodge
+
+stratospear summons 2 - this time creates four spears towards the corners, with one being smaller
+judgment jolt - go towards the smaller spear and hide all the way in the corner to dodge the enormous point-blank aoes
+
+fury's bolt + raidwide (empowered)
+
+thunderstorm - causes loads of small aoes to begin spawning on the ground
+
+stormcloud summons - place these both on one side, but still far apart
+tribunal summons (big) - get knocked towards the non-stormcloud side
+
+thunderstorm
+tribunal summons (small)
+
+tankbuster
+
+stratospear summons 3 - same as 1
+stormcloud summons - place these either on the unsafe side, or far in the corner on the safe side
+judgment jolt
+
+fury's bolt + raidwide (empowered)
+
+tribunal summons (big + small) - stand in a safe row while doing the big lateral knockback
+
+tankbuster
+raidwide
+
+loops from second thunderstorm until defeated

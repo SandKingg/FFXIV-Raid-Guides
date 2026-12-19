@@ -6,7 +6,7 @@ judgment jolt - causes the spears to explode into point-blank aoes
 	the small spear's aoe is much smaller, so move towards that corner
 
 executor summons - summons raiden who tethers to the player with the highest amount of orb stacks
-	ensure that the OT have the most stacks, they should have two and nobody else should have more than one
+	ensure that the OT has the most stacks, they should have two and nobody else should have more than one
 	raiden then flies towards the tethered player, killing them if it reaches them
 
 fury's bolt - empowers ramuh's next ability, causing it to instantly kill anyone without at least one orb stack
@@ -30,7 +30,7 @@ tribunal summons (empowered?) - summons adds at north and south that charge thro
 	the south add will do a line aoe that is also a knockback
 	this knockback will be increased if the ability is empowered
 	stand just behind the solid line near mid for empowered, and behind the dashed line for non-empowered
-	this lets you get knocked to the side and dodge the line aoes
+	this lets you get knocked to the side and dodge the line aoes from the north adds
 	everybody should be knocked to the same side for uptime
 
 tankbuster
@@ -39,6 +39,7 @@ raidwide
 fury's bolt
 thunderstorm (empowered) - causes loads of small aoes to begin spawning on the ground while also marking each role for a spread aoe
 	either all supports will spread first, or all dps
+	make sure you have one orb stack for your spread aoe
 
 executor summons
 tankbuster
@@ -52,11 +53,12 @@ raidwide
 fury's fourteen - empowers the boss with fourteen stacks of the damage up
 stratospear summons (empowered) - summons fourteen spears, seven on each side of the middle column
 tribunal summons (empowered) - look which side the adds are on, because this side will be unsafe
-centaur's charge - ramuh jumps to the opposite end of the middle line from the big add, then charges straight through
+centaur's charge (empowered) - ramuh jumps to the opposite end of the middle line from the big add, then charges straight through
 	one tank needs to move into the duty action zone, use a big cooldown and the duty action to mitigate the charge and knockback
 		make sure to be facing the boss and standing still, otherwise it doesn't work
 	everybody else needs to position such that they get knocked through one of the spears on the safe side, disabling its aoe
 	duty action tank needs to quickly move onto the safe side to dodge the aoes too
+	make sure everyone has an orb stack for the charge
 
 fury's bolt
 stepped leader (empowered) - this is now a doughnut aoe, so stay still
@@ -75,28 +77,33 @@ fury's bolt
 thunderstorm (empowered)
 shock blast
 stepped leader
+
 tankbuster
 raidwide
+
 fury's fourteen
 stratospear summons (empowered)
 tribunal summons (empowered) - also spawns some adds at east or west that do line aoes through their rows
-centaur's charge - stay in the safe row after getting knocked back
-fury's bolt
-raidwide (empowered)
+centaur's charge (empowered) - stay in the safe row after getting knocked back
+
+fury's bolt + raidwide (empowered)
+
 stormcloud summons
 levinforce
+
 raidwide
+
 chain lightning
 tankbuster
 raidwide
+
 fury's bolt - OPTIONAL
 stepped leader (empowered?)
-fury's bolt
-raidwide (empowered)
+fury's bolt + raidwide (empowered)
 raidwide
-fury's bolt
-raidwide (empowered)
+fury's bolt + raidwide (empowered)
 raidwide x2
+
 fury's fourteen
 stratospear summons
 enrage

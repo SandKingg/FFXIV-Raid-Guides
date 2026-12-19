@@ -18,16 +18,15 @@ geocrush - titan jumps to a random edge tile (not corner) doing a massive knockb
 	make sure you get knocked towards the furthest away corner, or use knockback resist
 	at the same time players get either yellow or orange cubes
 	1 tank, 1 healer and 1 dps will get yellow and everyone else gets orange
-split based on armaments
-
-timeline 1
-	earthen gauntlets - titan gets big fists, making only the squares in front of him safe
+will do one of two mini-phases based on what he transforms into
+gauntlets
+	massive landslide - titan gets big fists, making only the squares in front of him safe
 		yellows will go to the tiles further away in the order titan > dps > tank > healer while oranges stack up
 		quickly move out after the initial blast as the squares in front of him explode with aftershocks
 	
 	raidwide
 
-	landslide - titan turns to a random cardinal and jumps there, doing a T shaped aoe
+	landslide - titan turns to a random cardinal and jumps there, doing a large T-shaped aoe
 		the safe spots are the two sets of two further away edge tiles from the cardinal he jumps to
 		at the same time, bomb boulders drop down
 		make sure to quickly go back to titan to avoid the aftershocks
@@ -35,22 +34,8 @@ timeline 1
 		dodge to one side, then quickly to the other
 		make sure you stay on the correct bomb boulders to avoid the explosions
 
-	crumbling down - marks two sets of two players, one support and one dps, that drop boulders with proximity aoes
-		the first two should go west and the second two should go east
-		place the boulders directly in the middle of each quadrant, very slightly towards the corner
-		this means none will be considered too close and crumble
-	bomb boulders - three sets of three boulders drop down in vertical lines, that then explode in the order they were dropped
-		the centre line will always drop first
-	seismic wave - a big aoe from titan that needs to be line-of-sighted
-		first go east towards the non-glowing boulder and hide behind it to dodge the wave
-		then move into the small safe spots from the centre line, directly south (or north) of the boulder
-		then quickly dodge into the centre line once it explodes, be very quick if it's a 2-to-1 dodge
-
-	raidwide
-	tankbusters
-	geocrush - tanks DO NOT knockback resist this
-	
-	earthen wheels - titan turns into a car and charges the squares in front of him, knocking players back
+wheels
+	fault zone - titan turns into a car and charges the squares in front of him, knocking players back
 		this means the squares on the bigger side of him are safe
 		use the same order for yellow cubes and orange cubes stack
 		orange tank NEEDS aggro here
@@ -62,19 +47,21 @@ timeline 1
 		assign clock spots to spread out to after the doughnut
 		move one tile away to keep uptime
 
-timeline 2
-	earthen wheels
-	fault line
-	magnitude 5.0
-	crumbling down + bomb boulders
-	seismic wave
-	raidwide
-	tankbusters
-	geocrush
-	earthen gauntlets
-	raidwide
-	landslide
-	leftward/rightward landslide
+crumbling down - marks two sets of two players, one support and one dps, that drop boulders with proximity aoes
+	the first two should go west and the second two should go east
+	place the boulders directly in the middle of each quadrant, very slightly towards the corner
+	this means none will be considered too close and crumble
+bomb boulders - three sets of three boulders drop down in vertical lines, that then explode in the order they were dropped
+	the centre line will always drop first
+seismic wave - a big aoe from titan that needs to be line-of-sighted
+	first go east towards the non-glowing boulder and hide behind it to dodge the wave
+	then move into the small safe spots from the centre line, directly south (or north) of the boulder
+	then quickly dodge into the centre line once it explodes, be very quick if it's a 2-to-1 dodge
+
+raidwide
+tankbusters
+
+geocrush - the other mini-phase, tanks DO NOT knockback resist this
 
 earthen fury - a big raidwide
 
@@ -87,7 +74,6 @@ dual earthen fists - a big knockback circle at north, plus two earthen anguish t
 	the blue pyramid is weight of the world, which explodes all adjacent (and diagonal) tiles as well
 		it also gives a magic vuln meaning you can't be hit by another one
 	that player gets knocked SW into the corner while everyone else gets knocked SE
-
 megalith - a stack tankbuster
 
 tectonic uplift - marks two opposite quadrants that will rise up, while the other two stay down
@@ -125,12 +111,14 @@ weight of the world - either both tanks or both healers get blue markers and sho
 
 raidwide
 tumult
+
 plate fracture
 megalith
 plate fracture - will be either adjacent tile to the first one hit, pay attention
 	this is paired with a blue marker, 3 yellow markers and 4 orange markers
 	the blue marker should go into the SW corner of the rectangle
 	the orange markers should stack in the NE corner of the rectangle, while the yellow markers spread into the three tiles around them
+
 raidwide
 
 orogenesis - titan reappears, while titan maximum remains in the background
@@ -149,12 +137,16 @@ weight of the land (rotating) - marks four outer squares and one inner square fo
 dual earthen fists
 raidwide (small) + tumult
 raidwide (small) + raidwide (big)
+
 weight of the land (rotating) - this time supports get yellow markers and dps get orange
+
 earthen fist
 tankbusters
 megalith
 raidwide (big)
+
 weight of the land (rotating) - same as the first time
+
 earthen fist
 raidwide (small) + tumult
 raidwide (small) + tumult

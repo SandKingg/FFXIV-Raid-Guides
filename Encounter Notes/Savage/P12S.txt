@@ -113,3 +113,51 @@ unnatural enchainment 2 - destroys 7 of the 8 platforms, leaving just one next t
 raidwide - respawns the platforms too
 raidwide
 enrage
+
+
+-- PHASE 2 --
+ultima - raidwide
+
+palladian grasp - two tentacle tankbusters that hit the entire half of the room the tank is standing on, each one giving a vuln
+	have MT stand west and party east, then the tanks quickly tank swap, and swap sides to take the second hit
+	make sure to quickly swap back afterwards too
+
+gaiaochos - a big raidwide paired with a doughnut aoe that shrinks the arena down to a small circle
+	everyone's characters are also shrunk and movement is slowed down to compensate
+summon darkness - summons three angels around the small arena that will do line aoes in front of them
+	two angels will be 90 degrees apart and the third angel will be 135 degrees away from each of the other two
+missing link - supports and dps will be chained together and need to move towards the two safe spots
+	the pattern of angels will always make it so that two opposite cardinals or intercardinals are safe, so assign a priority for who goes to which
+demi parhelion - creates nine 'stars' above the arena in a 3x3 grid that indicate small point-blank aoes on the ground
+geocentrism - wraps her tenacles around the arena, showing which way the stars will be moved
+	also gives every player a red marker, which will do a small spread aoe after a few seconds
+	if one tentacle is reaching over the top, then the stars will move parallel to that tentacle leaving two small safe lines
+		if the tentacle is horizontal, the melees stay in the front line and the ranged in the back line, with supports closer to the middle
+		if the tentacle is vertical, one light party stays east, the other stays west, with tanks being furthest north then melees, healers and ranged
+	if both tentacles are wrapped around the sides of the arena, it will be a thin doughnut aoe instead
+		everyone should spread around the doughnut keeping roughly towards their colour pair
+raidwide - returns the platform to normal
+
+the classical concepts - a big raidwide that creates an array of shapes in a 4x3 grid
+	each column will have a blue icosahedron, with the other shapes being either red pyramids or yellow cubes
+	there will also be a set of playstation markers with supports being paired together and dps being paired together
+	assign one column for each playstation marker and stay close to your partner next to the blue icosahedron in that column
+	one player in each pair will have an alpha debuff and one player will have a beta debuff
+	each blue icosahedron wants to tether to one red pyramid and one yellow cube and there will always be only a single pattern where all four can do that
+	work out which two shapes yours will tether to, then stand so that each player intercepts a tether
+	you can assign a priority for alphas to take one type of shape and betas to take another
+	if a shape is allowed to tether 'properly' then it will do a massive flare raidwide that is likely a wipe
+implode - move away from the shapes afterwards as they explode in point-blank aoes
+	it's safe to stand directly in the middle between four shapes
+palladian ray - slams two tentacles into the arena, one towards east and one towards west
+	each tentacle aims a repeating cone aoe towards the four closest players
+	stay on your half of the arena after the shapes explode to bait the cones from the tentacles
+	quickly move away after baiting to avoid getting hit more than once by the cone aoes as they give magic vuln
+
+raidwide
+
+crush helm - four hits on each tank that leave a stacking esunable physical vuln debuff, followed by a final tankbuster hit
+	each healer needs to quickly esuna their tank after four stacks so they can survive the final hit
+	make sure to mitigate too, since it still hits hard even without any stacks
+
+caloric theory

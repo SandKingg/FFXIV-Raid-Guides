@@ -1,0 +1,85 @@
+voice of the land - raidwide
+
+evil earth - marks one tile for a propagating aoe, each hit will make the next one hit all adjacent tiles including diagonals
+	dodge from a safe spot into an adjacent spot after it explodes
+
+weight of the land - aoes on random tiles, don't stand on them
+
+stonecrusher - an aoe tankbuster that gives a physical vuln
+
+crumbling down - creates two proximity markers towards two opposite cardinals, go to the edge on a non-covered cardinal
+	these markers create large boulders, with one glowing and crumbling away
+seismic wave - a big aoe from titan that needs to be line-of-sighted behind a safe boulder
+
+geocrush - titan jumps to a random edge tile (not corner) doing a massive knockback
+	make sure you get knocked towards the furthest away corner, or use knockback resist
+will do one of two mini-phases based on what he transforms into
+gauntlets
+	massive landslide - titan gets big fists, doing two massive aoes either side of him, making only the squares in front of him safe
+		getting hit by this will instantly knock you off the arena
+		quickly move out after the initial blast as the squares in front of him explode with aftershocks
+
+wheels
+	fault zone - titan turns into a car and charges the squares in front of him, knocking players back
+		this means the squares on the bigger side of him are safe
+		getting hit by the car's driving will also instantly kill you
+		remember to dodge the aftershocks, they propagate one column at a time
+
+tankbuster
+
+bomb boulders - creates four bomb boulders, one towards each corner, that will explode after a few seconds
+cobalt bomb - empowers one of the boulders, turning it giant and making its explosion giant too
+	stay at the edge between two non-giant boulders to dodge the explosions
+
+raidwide
+
+geocrush - the other mini-phase
+
+earthen fury - a big raidwide that also gives a dot
+
+tankbuster
+
+bomb boulders 2 - creates three lines of three boulders each that explode in the order they were dropped down in
+cobalt bomb - will always enlarge one of the first line to spawn
+	to dodge, stay away from the giant bomb and dodge from the third line into the first once it explodes
+weight of the land
+
+raidwide
+
+crumbling down
+evil earth
+seismic wave - make sure to dodge the evil earth aoes before going behind the boulder
+
+tankbuster
+
+geocrush 2 - now the mini-phases are empowered
+gauntlets
+	massive landslide
+
+	landslide - titan turns to a random cardinal and jumps there, telegraphing a large T-shaped aoe
+		make sure to move away from the aftershocks after going to the safe tiles
+	leftward/rightward landslide - titan will cleave to his left or right, then aftershocks explode the other safe area, one column at a time
+		dodge to one side, then quickly to the other
+
+	landslide
+	leftwards/rightward landslide
+
+wheels
+	fault zone x3 - this time he charges three times, swapping columns each time
+		make sure to dodge aftershocks and reposition into the safe column after each one
+	magnitude 5.0 - a doughnut aoe centred on the boss
+
+tankbuster
+
+bomb boulders 3 - drops two sets of boulders, one set towards each corner, and the other set towards the cardinals with one in mid too
+	the boulders explode in the order they were dropped down in, so start towards one in the second set to drop
+evil earth - after dodging into the safe spots from the bomb boulders, make sure to move to somewhere you can dodge the propagating aoes too
+
+raidwide
+evil earth
+weight of the land
+tankbuster
+
+geocrush 2 - the other empowered mini-phase
+
+loops from earthen fury until defeated
