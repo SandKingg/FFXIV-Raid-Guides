@@ -33,6 +33,7 @@ runaway train - transports everyone to an alternate dimension for an add phase
 		aetherochar - 3 orbs means three random players are targetted for a spread aoe, so everybody needs to stay spread
 			you can have the melees stay east/west and the healers stay north/south at max melee
 			then the ranged dps adjust for spreads with one north priority and one south priority
+		another cue for this is, after the puffs, if the train roars it's light parties, if it rings its bell it's spreads
 	loops until the add is destroyed
 	runaway train - big transition raidwide back to the original area
 
